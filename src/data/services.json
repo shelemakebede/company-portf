@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Web Development",
+    "description": "We design and build high-performance, SEO-optimized, and scalable websites using modern technologies like React, Vite, and Next.js.",
+    "icon": "Globe"
+  },
+  {
+    "title": "Mobile App Development",
+    "description": "Crafting stunning, responsive mobile apps that deliver seamless experiences on both Android and iOS platforms.",
+    "icon": "Smartphone"
+  },
+  {
+    "title": "UI/UX Design",
+    "description": "Transforming concepts into engaging, user-centered designs that balance aesthetics with usability.",
+    "icon": "Palette"
+  },
+  {
+    "title": "AI & Automation",
+    "description": "Leveraging artificial intelligence and automation to optimize business operations and accelerate decision-making.",
+    "icon": "Cpu"
+  },
+  {
+    "title": "Cloud Solutions",
+    "description": "Empowering digital scalability and reliability through tailored cloud architecture and DevOps practices.",
+    "icon": "Cloud"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Samuel",
+    "title": "Sales and Marketing Departments",
+    "photo": "/sam.png"
+  },
+  {
+    "name": "Hawi",
+    "title": "Support and Operations Departments",
+    "photo": "/girl.png"
+  },
+  {
+    "name": "Shelema",
+    "title": "Product and Technology Departments",
+    "photo": "/shel.png"
+  },
+  {
+    "name": "Obsinan",
+    "title": "Project Management and Analysis",
+    "photo": "/boy.png"
+  }
+]

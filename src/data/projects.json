@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "title": "OrbitX Web Platform",
+    "description": "A scalable enterprise web platform enabling real-time collaboration and analytics for tech companies.",
+    "image": "/pp.png",
+    "category": "Web Development",
+    "live": "https://your-live-demo-link.com"
+
+  },
+  {
+    "id": "2",
+    "title": "Astra Mobile App",
+    "description": "An elegant and intuitive mobile application built with Flutter for a seamless cross-platform experience.",
+    "image": "/po.png",
+    "category": "Mobile App",
+    "live": "https://your-live-demo-link.com"
+
+  },
+  {
+    "id": "3",
+    "title": "Nova AI Dashboard",
+    "description": "A cutting-edge analytics dashboard using AI to deliver smart business insights with dynamic visualizations.",
+    "image": "/task-man.png",
+    "category": "AI & Automation",
+    "live": "https://your-live-demo-link.com"
+
+  },
+  {
+    "id": "4",
+    "title": "Lumos UX Redesign",
+    "description": "A complete UX/UI overhaul for a SaaS product — boosting engagement and conversion rates.",
+    "image": "/team.jpg",
+    "category": "UI/UX Design",
+    "live": "https://your-live-demo-link.com"
+
+  },
+  {
+    "id": "5",
+    "title": "CloudSync Infrastructure",
+    "description": "A robust cloud architecture optimized for high-performance APIs and microservices deployment.",
+    "image": "/sam.png",
+    "category": "Cloud Solutions",
+    "live": "https://your-live-demo-link.com"
+
+  },
+  {
+    "id": "6",
+    "title": "Helix Automation Suite",
+    "description": "An intelligent process automation system leveraging AI bots to streamline business operations.",
+    "image": "/task-man.png",
+    "category": "Automation",
+    "live": "https://your-live-demo-link.com"
+
+  }
+]
